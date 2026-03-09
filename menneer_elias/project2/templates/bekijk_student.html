@@ -1,0 +1,72 @@
+{% extends "basis.html" %}
+{% block inhoud %}
+
+<div class="rij" style="margin-bottom:2rem">
+  <a href="{{ url_for('leerkracht_dashboard') }}" class="btn btn-ghost">← terug</a>
+  <h1 style="margin:0">{{ student.gebruikersnaam }}</h1>
+</div>
+
+{% if not project %}
+  <div class="kaart">
+    <p style="color:var(--muted)">Deze student heeft zijn/haar project nog niet ingesteld.</p>
+  </div>
+
+{% else %}
+
+  <div class="raster-2">
+    <div class="kaart">
+      <div class="kaart-label">Projecttitel</div>
+      <div class="kaart-waarde" style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700">{{ project.titel }}</div>
+    </div>
+    <div class="kaart">
+      <div class="kaart-label">Teamleden</div>
+      <div class="kaart-waarde">{{ project.teamleden }}</div>
+    </div>
+  </div>
+
+  <div class="kaart">
+    <div class="kaart-label">Doelstelling</div>
+    <div class="kaart-waarde">{{ project.doel }}</div>
+  </div>
+
+  <div class="raster-2">
+    <div class="kaart">
+      <div class="kaart-label">Planning & deadlines</div>
+      <div class="kaart-waarde">{{ project.planning }}</div>
+    </div>
+    <div class="kaart">
+      <div class="kaart-label">Materialen</div>
+      <div class="kaart-waarde">{{ project.materialen }}</div>
+    </div>
+  </div>
+
+  <div class="ruimte"></div>
+  <h2>Wekelijkse logs</h2>
+
+  {% if not logs %}
+    <p style="color:var(--muted)">Nog geen logs.</p>
+  {% endif %}
+
+  {% for log in logs %}
+    <div class="log-item">
+      <div class="log-datum">Week {{ log.weeknummer }} — {{ log.datum }}</div>
+
+      <div class="kaart-label" style="margin-top:.5rem">Wat gedaan</div>
+      <div class="kaart-waarde" style="margin-bottom:.75rem">{{ log.wat_gedaan }}</div>
+
+      {% if log.ai_samenvatting %}
+        <div class="kaart-label">AI samenvatting</div>
+        <div class="kaart-waarde" style="color:var(--accent);margin-bottom:.75rem;font-size:.85rem">{{ log.ai_samenvatting }}</div>
+      {% endif %}
+
+      <div class="kaart-label">Persoonlijke reflectie</div>
+      <div class="kaart-waarde" style="color:var(--muted)">{{ log.reflectie }}</div>
+      <div style="margin-top:.75rem">
+        <a href="{{ url_for('download_pdf', student_id=student.id, log_id=log.id) }}" class="btn" style="font-size:.75rem;padding:.35rem .9rem">⬇ download PDF</a>
+      </div>
+    </div>
+  {% endfor %}
+
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="GO! Erasmusatheneum Deinze — Ontdek alle studierichtingen per graad."/>
+  <title>GO! Erasmusatheneum Deinze</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/main.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════ NAV ═══════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-brand">
+      <div class="nav-brand-mark">
+        <svg viewBox="0 0 20 20" fill="none">
+          <path d="M10 2L3 6v8l7 4 7-4V6L10 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M10 2v12M3 6l7 4 7-4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="nav-brand-text">
+        <span class="nav-brand-name">Erasmusatheneum</span>
+        <span class="nav-brand-city">GO! Deinze</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/" class="nav-link active">Home</a></li>
+      <li><a href="#richtingen" class="nav-link">Richtingen</a></li>
+      <li><a href="#schoolleven" class="nav-link">Schoolleven</a></li>
+      <li><a href="https://www.erasmusatheneum.be/nieuws" class="nav-link" target="_blank">Nieuws</a></li>
+      <li><a href="https://www.erasmusatheneum.be/contact" class="nav-link nav-cta" target="_blank">Inschrijven</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="/">Home</a>
+  <a href="#richtingen">Richtingen</a>
+  <a href="#schoolleven">Schoolleven</a>
+  <a href="https://www.erasmusatheneum.be/nieuws" target="_blank">Nieuws</a>
+  <a href="https://www.erasmusatheneum.be/contact" class="mobile-cta" target="_blank">Inschrijven</a>
+</div>
+
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-kicker">
+      <span class="kicker-pill">GO! Onderwijs</span>
+      Deinze
+    </div>
+    <h1 class="hero-title">Ontdek<br><em>jouw richting</em></h1>
+    <p class="hero-body">
+      Van wetenschappen tot sport, van IT tot zorg —
+      bij Erasmusatheneum vind je een opleiding die past bij wie jij bent.
+    </p>
+    <div class="hero-actions">
+      <a href="#richtingen" class="btn btn-fill">
+        Bekijk alle richtingen
+        <svg class="btn-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="https://www.erasmusatheneum.be/contact" class="btn btn-ghost" target="_blank">Opendeurdag</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <strong>30+</strong><span>richtingen</span>
+      </div>
+      <div class="hero-stat-div"></div>
+      <div class="hero-stat">
+        <strong>2 campussen</strong><span>Deinze</span>
+      </div>
+      <div class="hero-stat-div"></div>
+      <div class="hero-stat">
+        <strong>1ste t.e.m. 3de</strong><span>graad</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-mosaic">
+      <!--
+        FOTO'S TOEVOEGEN — vervang elke .photo-ph div door:
+        <img src="images/foto.jpg" alt="beschrijving">
+        Formaat linkerkolom: 600×900px / rechts: 600×450px
+      -->
+      <div class="photo-cell photo-tall">
+        <div class="photo-ph" style="--c:#c8d4e4">Schoolgebouw<br><small>600×900px</small></div>
+      </div>
+      <div class="photo-cell">
+        <div class="photo-ph" style="--c:#d4cce0">Leerlingen<br><small>600×450px</small></div>
+      </div>
+      <div class="photo-cell">
+        <div class="photo-ph" style="--c:#ccd8cc">Klaslokaal<br><small>600×450px</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ RICHTINGEN ═══════════════════════ -->
+<section class="richtingen-section" id="richtingen">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="section-head-left reveal">
+        <span class="overline">Studieaanbod</span>
+        <h2 class="section-title">Kies jouw richting</h2>
+        <p class="section-lead">Klik op een richting voor vakken, lesuren en vervolgmogelijkheden.</p>
+      </div>
+
+      <!-- GRAAD TABS -->
+      <div class="grade-tabs reveal" id="grade-tabs">
+        <button class="gtab active" data-g="1">1ste graad</button>
+        <button class="gtab" data-g="2">2de graad</button>
+        <button class="gtab" data-g="3">3de graad</button>
+      </div>
+    </div>
+
+    <!-- TYPE FILTER — wisselt mee met graad -->
+    <div class="type-filter" id="type-filter">
+      <!-- 1ste graad filters -->
+      <div class="tfilter-group" data-fg="1">
+        <span class="filter-label">Stroom</span>
+        <button class="fpill on" data-t="alle">Alle</button>
+        <button class="fpill" data-t="a-1">1ste jaar A</button>
+        <button class="fpill" data-t="b-1">1ste jaar B</button>
+        <button class="fpill" data-t="a-2">2de jaar A</button>
+        <button class="fpill" data-t="b-2">2de jaar B</button>
+      </div>
+      <!-- 2de graad filters -->
+      <div class="tfilter-group hidden" data-fg="2">
+        <span class="filter-label">Finaliteit</span>
+        <button class="fpill on" data-t="alle">Alle</button>
+        <button class="fpill" data-t="doorstroom">Doorstroom</button>
+        <button class="fpill" data-t="dubbel">Dubbele finaliteit</button>
+        <button class="fpill" data-t="arbeidsmarkt">Arbeidsmarkt</button>
+      </div>
+      <!-- 3de graad filters -->
+      <div class="tfilter-group hidden" data-fg="3">
+        <span class="filter-label">Finaliteit</span>
+        <button class="fpill on" data-t="alle">Alle</button>
+        <button class="fpill" data-t="doorstroom">Doorstroom</button>
+        <button class="fpill" data-t="dubbel">Dubbele finaliteit</button>
+        <button class="fpill" data-t="arbeidsmarkt">Arbeidsmarkt</button>
+      </div>
+    </div>
+
+    <!--
+    ═══════════════════════════════════════════════════════════
+    RICHTING GRID
+    Nieuwe richting toevoegen:
+      1. Kopieer een .rcard blok
+      2. Stel data-g (graad: 1/2/3) en data-t (type) in
+      3. Stel data-k in op unieke key
+      4. Voeg entry toe in js/richtingen.js → RICHTINGEN object
+    ═══════════════════════════════════════════════════════════
+    -->
+    <div class="rcard-grid" id="rcard-grid">
+
+      <!-- ══════════ 1STE GRAAD ══════════ -->
+
+      <article class="rcard" data-g="1" data-t="a-1" data-k="1a-jaar1" onclick="openModal('1a-jaar1')">
+        <div class="rcard-img">
+          <!-- <img src="images/1a-jaar1.jpg" alt="1ste jaar A-stroom"> -->
+          <div class="photo-ph" style="--c:#c4d0e4">1ste jaar A-stroom</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-a">A-stroom</span>
+            <span class="tag tag-yr">1ste jaar</span>
+          </div>
+          <h3 class="rcard-name">1ste jaar A-stroom</h3>
+          <p class="rcard-desc">7 keuze-opties: Latijn, sport, mens & taal, wetenschappen, programmeren, voetbal en STEM.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard" data-g="1" data-t="b-1" data-k="1b-jaar1" onclick="openModal('1b-jaar1')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#ccd8c8">1ste jaar B-stroom</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-b">B-stroom</span>
+            <span class="tag tag-yr">1ste jaar</span>
+          </div>
+          <h3 class="rcard-name">1ste jaar B-stroom</h3>
+          <p class="rcard-desc">Praktijkgericht leren op eigen tempo. Keuze tussen 1B en 1B voetbal.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard" data-g="1" data-t="a-2" data-k="2a-jaar2" onclick="openModal('2a-jaar2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#d4c8e0">2de jaar A-stroom</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-a">A-stroom</span>
+            <span class="tag tag-yr">2de jaar</span>
+          </div>
+          <h3 class="rcard-name">2de jaar A-stroom</h3>
+          <p class="rcard-desc">5 opties: moderne talen & wetenschappen, klassieke talen, maatschappij & welzijn, STEM en sport.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard" data-g="1" data-t="b-2" data-k="2b-jaar2" onclick="openModal('2b-jaar2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c8d4c8">2de jaar B-stroom</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-b">B-stroom</span>
+            <span class="tag tag-yr">2de jaar</span>
+          </div>
+          <h3 class="rcard-name">2de jaar B-stroom</h3>
+          <p class="rcard-desc">4 praktijkgerichte opties: STEM, economie & organisatie, maatschappij & welzijn en sport.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <!-- ══════════ 2DE GRAAD — DOORSTROOM ══════════ -->
+
+      <article class="rcard hidden" data-g="2" data-t="doorstroom" data-k="eco-wet-2" onclick="openModal('eco-wet-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c4d0e8">Economische wetenschappen</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Economische wetenschappen</h3>
+          <p class="rcard-desc">Economie, wiskunde en talen als basis. Voorbereiding op economische of sociale hogere studies.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="doorstroom" data-k="hum-wet-2" onclick="openModal('hum-wet-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#d4c8e0">Humane wetenschappen</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Humane wetenschappen</h3>
+          <p class="rcard-desc">Maatschappij, gedrag en talen centraal. Kritisch denken en communiceren als rode draad.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="doorstroom" data-k="nat-wet-2" onclick="openModal('nat-wet-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c4d8d0">Natuurwetenschappen</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Natuurwetenschappen</h3>
+          <p class="rcard-desc">Biologie, chemie en fysica als kern. Springplank naar wetenschappelijke hogere studies.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="doorstroom" data-k="sport-wet-2" onclick="openModal('sport-wet-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c8e0cc">Sportwetenschappen</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Sportwetenschappen</h3>
+          <p class="rcard-desc">Volledig ASO-programma gecombineerd met dagelijkse sporttraining. Ideaal voor sporttalenten.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden · 6–8u sport
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="doorstroom" data-k="latijn-2" onclick="openModal('latijn-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#e0d8c4">Latijn</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Latijn</h3>
+          <p class="rcard-desc">Klassieke talen als fundament voor analytisch denken en taalvaardigheid. Sterke voorbereiding op universitaire studies.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <!-- 2DE GRAAD — DUBBELE FINALITEIT -->
+
+      <article class="rcard hidden" data-g="2" data-t="dubbel" data-k="maat-welz-2" onclick="openModal('maat-welz-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#dcd0e8">Maatschappij & welzijn</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-du">Dubbele finaliteit</span>
+          </div>
+          <h3 class="rcard-name">Maatschappij & welzijn</h3>
+          <p class="rcard-desc">Zorg, welzijn en maatschappij. Direct inzetbaar of klaar voor hogere studies in sociale sector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="dubbel" data-k="bedr-org-2" onclick="openModal('bedr-org-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#d8e4d0">Bedrijf & organisatie</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-du">Dubbele finaliteit</span>
+          </div>
+          <h3 class="rcard-name">Bedrijf & organisatie</h3>
+          <p class="rcard-desc">Economie, administratie en organisatie in de praktijk. Klaar voor de arbeidsmarkt of hoger onderwijs.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="dubbel" data-k="elektro-2" onclick="openModal('elektro-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c8d4e8">Elektrotechnieken</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-du">Dubbele finaliteit</span>
+          </div>
+          <h3 class="rcard-name">Elektrotechnieken</h3>
+          <p class="rcard-desc">Elektrische installaties en technische systemen. Breed inzetbaar in de technische sector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <!-- 2DE GRAAD — ARBEIDSMARKT -->
+
+      <article class="rcard hidden" data-g="2" data-t="arbeidsmarkt" data-k="schilder-2" onclick="openModal('schilder-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#e4d8c4">Schilderen & decoratie</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Schilderen & decoratie</h3>
+          <p class="rcard-desc">Schilder- en decoratietechnieken in de praktijk. Directe aansluiting op de bouwsector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="arbeidsmarkt" data-k="org-log-2" onclick="openModal('org-log-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#d0dce4">Organisatie & logistiek</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Organisatie & logistiek</h3>
+          <p class="rcard-desc">Praktische logistiek en organisatie. Klaar om direct aan de slag te gaan in de logistieke sector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="arbeidsmarkt" data-k="bew-sport-2" onclick="openModal('bew-sport-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c8e0cc">Beweging & sport</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Beweging & sport</h3>
+          <p class="rcard-desc">Sport en beweging als beroep. Begeleiding, animatie en sportondersteuning in de praktijk.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="arbeidsmarkt" data-k="zorg-welz-2" onclick="openModal('zorg-welz-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#e0d0dc">Zorg & welzijn</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Zorg & welzijn</h3>
+          <p class="rcard-desc">Zorgtaken en welzijnsondersteuning in de praktijk. Directe inzet in de zorgsector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="2" data-t="arbeidsmarkt" data-k="hout-2" onclick="openModal('hout-2')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#dcd0c0">Hout</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Hout</h3>
+          <p class="rcard-desc">Houtbewerking en schrijnwerk in de praktijk. Voorbereiding op een job in de hout- en bouwsector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <!-- ══════════ 3DE GRAAD — DOORSTROOM ══════════ -->
+
+      <article class="rcard hidden" data-g="3" data-t="doorstroom" data-k="lat-mod-3" onclick="openModal('lat-mod-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#e0d8c4">Latijn – moderne talen / wetenschappen</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Latijn – mod. talen / wetenschappen</h3>
+          <p class="rcard-desc">Klassieke basis gecombineerd met moderne talen of wetenschappen. Sterke universitaire voorbereiding.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="doorstroom" data-k="eco-mod-3" onclick="openModal('eco-mod-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c8d4e4">Economie – mod. talen / wiskunde</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Economie – mod. talen / wiskunde</h3>
+          <p class="rcard-desc">Economische vorming met sterke taal- of wiskundige component. Ideaal voor economische of sociale studies.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="doorstroom" data-k="wet-wisk-3" onclick="openModal('wet-wisk-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#bccce0">Wetenschappen – wiskunde</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Wetenschappen – wiskunde</h3>
+          <p class="rcard-desc">Het meest uitdagende wetenschappelijke programma. Voorbereiding op exacte wetenschappen, geneeskunde of ingenieurswetenschappen.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden · 8u wiskunde
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="doorstroom" data-k="hum-wet-3" onclick="openModal('hum-wet-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#d4c4dc">Humane wetenschappen</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Humane wetenschappen</h3>
+          <p class="rcard-desc">Rechten, communicatie, sociologie — brede menswetenschappelijke vorming met sterke taalcomponent.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden · 8u talen
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="doorstroom" data-k="sport-wet-3" onclick="openModal('sport-wet-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c4dcc8">Sportwetenschappen</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-ds">Doorstroom</span>
+          </div>
+          <h3 class="rcard-name">Sportwetenschappen</h3>
+          <p class="rcard-desc">Doorstroom ASO gecombineerd met intensieve dagelijkse sporttraining. Voor de gemotiveerde sporter.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden · 6–8u sport
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <!-- 3DE GRAAD — DUBBELE FINALITEIT -->
+
+      <article class="rcard hidden" data-g="3" data-t="dubbel" data-k="appl-data-3" onclick="openModal('appl-data-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c0cce0">Applicatie- & databeheer</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-du">Dubbele finaliteit</span>
+          </div>
+          <h3 class="rcard-name">Applicatie- & databeheer</h3>
+          <p class="rcard-desc">Programmeren, databases en webontwikkeling. Direct aan het werk of verder studeren in IT.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden · 10u IT-vakken
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="dubbel" data-k="taal-comm-3" onclick="openModal('taal-comm-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#dcd0e8">Taal & communicatie</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-du">Dubbele finaliteit</span>
+          </div>
+          <h3 class="rcard-name">Taal & communicatie</h3>
+          <p class="rcard-desc">Talen, media en communicatie in de praktijk. Klaar voor de communicatiesector of hogere taalstudie.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="dubbel" data-k="bedr-org-3" onclick="openModal('bedr-org-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#d0dcc8">Bedrijfsorganisatie</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-du">Dubbele finaliteit</span>
+          </div>
+          <h3 class="rcard-name">Bedrijfsorganisatie</h3>
+          <p class="rcard-desc">Bedrijfsbeheer, boekhouding en organisatie. Breed inzetbaar in de economische en administratieve sector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="dubbel" data-k="gezond-3" onclick="openModal('gezond-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#e0ccd8">Gezondheidszorg</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-du">Dubbele finaliteit</span>
+          </div>
+          <h3 class="rcard-name">Gezondheidszorg</h3>
+          <p class="rcard-desc">Zorg en gezondheid in de praktijk. Voorbereiding op een job in de zorgsector of verdere studies.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <!-- 3DE GRAAD — ARBEIDSMARKT -->
+
+      <article class="rcard hidden" data-g="3" data-t="arbeidsmarkt" data-k="schrijn-3" onclick="openModal('schrijn-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#dcd0bc">Binnenschrijnwerk & interieur</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Binnenschrijnwerk & interieur</h3>
+          <p class="rcard-desc">Schrijnwerk, afwerking en interieurbouw. Klaar om direct aan de slag te gaan in de bouwsector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="arbeidsmarkt" data-k="deco-schilder-3" onclick="openModal('deco-schilder-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#e4d8c0">Decoratie- & schilderwerken</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Decoratie- & schilderwerken</h3>
+          <p class="rcard-desc">Gevorderde schilder- en decoratietechnieken. Volledig klaar voor de bouw- en decoratiesector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="arbeidsmarkt" data-k="onthaal-3" onclick="openModal('onthaal-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#d4c8dc">Onthaal, organisatie & sales</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Onthaal, organisatie & sales</h3>
+          <p class="rcard-desc">Klantcontact, organisatie en verkoop in de praktijk. Direct inzetbaar in dienstverlenende sectoren.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="arbeidsmarkt" data-k="basiszorg-3" onclick="openModal('basiszorg-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#e0ccd8">Basiszorg & ondersteuning</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Basiszorg & ondersteuning</h3>
+          <p class="rcard-desc">Zorgtaken en ondersteuning in woonzorgcentra of thuiszorg. Direct inzetbaar in de zorgsector.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <article class="rcard hidden" data-g="3" data-t="arbeidsmarkt" data-k="bew-sport-3" onclick="openModal('bew-sport-3')">
+        <div class="rcard-img">
+          <div class="photo-ph" style="--c:#c4dcc8">Beweging & sport</div>
+        </div>
+        <div class="rcard-body">
+          <div class="rcard-meta">
+            <span class="tag tag-am">Arbeidsmarkt</span>
+          </div>
+          <h3 class="rcard-name">Beweging & sport</h3>
+          <p class="rcard-desc">Sportbegeleiding en -animatie in de praktijk. Direct aan de slag in sportclubs, fitnesscentra of recreatie.</p>
+          <div class="rcard-hours">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            32 lestijden per week
+          </div>
+          <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </article>
+
+      <!--
+        ═══════════════════════════════════════════════
+        NIEUWE RICHTING TOEVOEGEN — kopieer dit blok:
+
+        <article class="rcard hidden" data-g="3" data-t="dubbel" data-k="jouw-key" onclick="openModal('jouw-key')">
+          <div class="rcard-img">
+            <div class="photo-ph" style="- -c:#c8d4e0">Naam richting</div>
+          </div>
+          <div class="rcard-body">
+            <div class="rcard-meta">
+              <span class="tag tag-du">Dubbele finaliteit</span>
+            </div>
+            <h3 class="rcard-name">Naam Richting</h3>
+            <p class="rcard-desc">Korte omschrijving.</p>
+            <div class="rcard-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden per week
+            </div>
+            <span class="rcard-cta">Meer weten <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </article>
+        ═══════════════════════════════════════════════
+      -->
+
+    </div><!-- /rcard-grid -->
+
+    <p class="voetbal-note">
+      Vanaf het tweede jaar kan je binnen elke studierichting kiezen voor de optie voetbal — op beide campussen.
+    </p>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════ SCHOOLLEVEN ═══════════════════════ -->
+<section class="life-section" id="schoolleven">
+  <div class="container">
+    <div class="life-inner">
+      <div class="life-text reveal">
+        <span class="overline">Meer dan lessen</span>
+        <h2 class="section-title">Schoolleven bij Erasmusatheneum</h2>
+        <p>Sport, projecten, uitstappen, leerlingenraad en stages — bij ons stopt het leren niet aan de deur van het klaslokaal. Met twee campussen in Deinze vind je altijd jouw plek.</p>
+        <a href="https://www.erasmusatheneum.be/onze-school" class="btn btn-ghost" target="_blank" style="margin-top:1.5rem;width:fit-content">
+          Meer over onze school
+          <svg class="btn-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="life-photos reveal">
+        <div class="life-photo life-photo-tall">
+          <div class="photo-ph" style="--c:#d0d8e4">Foto activiteit<br><small>500×700px</small></div>
+        </div>
+        <div class="life-photo">
+          <div class="photo-ph" style="--c:#d8d0e0">Foto sport<br><small>500×340px</small></div>
+        </div>
+        <div class="life-photo">
+          <div class="photo-ph" style="--c:#ccd8cc">Foto project<br><small>500×340px</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CTA ═══════════════════════ -->
+<section class="cta-section" id="opendeur">
+  <div class="container">
+    <div class="cta-inner">
+      <div>
+        <span class="overline" style="color:rgba(255,255,255,.4)">Nog vragen?</span>
+        <h2>Kom langs op de opendeurdag</h2>
+        <p>Ontmoet onze leerkrachten en leerlingen, volg een rondleiding en ontdek welke richting bij jou past.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="https://www.erasmusatheneum.be/contact" class="btn btn-white" target="_blank">
+          Schrijf je in
+          <svg class="btn-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://www.erasmusatheneum.be/contact" class="btn btn-ghost-w" target="_blank">Contacteer ons</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="nav-brand-mark" style="--sz:26px">
+            <svg viewBox="0 0 20 20" fill="none"><path d="M10 2L3 6v8l7 4 7-4V6L10 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 2v12M3 6l7 4 7-4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          GO! Erasmusatheneum Deinze
+        </div>
+        <p>Volhardingslaan 11 (campus VH)<br>Peter Benoitlaan 10 (campus PB)<br>9800 Deinze<br><br>09 381 56 00 (campus VH)<br>09 381 55 00 (campus PB)<br>secretariaat@erasmusatheneum.be</p>
+      </div>
+      <div class="footer-col">
+        <h4>Richtingen</h4>
+        <a href="#richtingen" onclick="switchGrade('1')">1ste graad</a>
+        <a href="#richtingen" onclick="switchGrade('2')">2de graad</a>
+        <a href="#richtingen" onclick="switchGrade('3')">3de graad</a>
+        <a href="https://www.erasmusatheneum.be/studierichtingen" target="_blank">Alle richtingen</a>
+      </div>
+      <div class="footer-col">
+        <h4>School</h4>
+        <a href="https://www.erasmusatheneum.be/onze-school" target="_blank">Over ons</a>
+        <a href="https://www.erasmusatheneum.be/voetbalopleiding" target="_blank">Voetbalopleiding</a>
+        <a href="https://www.erasmusatheneum.be/nieuws" target="_blank">Nieuws</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="https://www.erasmusatheneum.be/contact" target="_blank">Inschrijven</a>
+        <a href="https://www.erasmusatheneum.be/contact" target="_blank">Opendeurdag</a>
+        <a href="https://www.facebook.com/erasmusatheneumdeinze" target="_blank">Facebook</a>
+        <a href="https://instagram.com/goerasmusatheneumdeinze" target="_blank">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 GO! Erasmusatheneum Deinze</span>
+      <span>GO! Onderwijs van de Vlaamse Gemeenschap</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════ MODAL ═══════════════════════ -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeOnBackdrop(event)">
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-cover" id="modal-cover">
+      <div class="modal-cover-bg" id="modal-cover-bg"></div>
+      <div class="modal-cover-grad"></div>
+      <button class="modal-close" onclick="closeModal()" aria-label="Sluiten">
+        <svg viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-cover-content">
+        <div class="modal-pre" id="modal-pre"></div>
+        <h2 class="modal-title" id="modal-title"></h2>
+      </div>
+    </div>
+    <div class="modal-body">
+      <p class="modal-intro" id="modal-intro"></p>
+      <div class="modal-hours" id="modal-hours"></div>
+      <div class="modal-cols" id="modal-cols"></div>
+      <div class="modal-cta-bar">
+        <div>
+          <p>Interesse? Kom langs op onze opendeurdag.</p>
+          <strong>We beantwoorden al je vragen.</strong>
+        </div>
+        <a href="https://www.erasmusatheneum.be/contact" class="btn btn-fill" target="_blank">Contacteer ons</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/richtingen.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

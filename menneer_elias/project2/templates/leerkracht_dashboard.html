@@ -1,0 +1,18 @@
+{% extends "basis.html" %}
+{% block inhoud %}
+
+<h1>Leerkracht dashboard</h1>
+<h3>Alle studentenmappen</h3>
+
+{% if not studenten %}
+  <p style="color:var(--muted)">Geen studenten gevonden.</p>
+{% endif %}
+
+{% for student in studenten %}
+  <a href="{{ url_for('bekijk_student', student_id=student.id) }}" class="student-rij">
+    <span style="font-family:'Syne',sans-serif;font-weight:600">{{ student.gebruikersnaam }}</span>
+    <span class="badge">map openen →</span>
+  </a>
+{% endfor %}
+
+{% endblock %}

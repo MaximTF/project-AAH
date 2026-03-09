@@ -1,0 +1,26 @@
+{% extends "basis.html" %}
+{% block inhoud %}
+
+<h1>Week toevoegen</h1>
+<h3>{{ project.titel }}</h3>
+
+<form method="POST">
+  <label>Wat heb je deze week gedaan?</label>
+  <textarea name="wat_gedaan" required placeholder="Beschrijf concreet wat je gedaan, getest, gebouwd of onderzocht hebt..."></textarea>
+
+  <label>Jouw persoonlijke reflectie</label>
+  <textarea name="reflectie" placeholder="Wat ging goed? Wat was moeilijk? Wat zou je anders doen?"></textarea>
+
+  <p style="font-size:.8rem;color:var(--muted);margin-bottom:1.2rem">
+    💡 De AI maakt een korte gestructureerde samenvatting van wat je gedaan hebt. Je persoonlijke reflectie wordt nooit door de AI aangeraakt — dat schrijf jij zelf.
+    <br><br>
+    📁 Er worden automatisch twee bestanden aangemaakt: <strong>week{{ logs_aantal + 1 }}.md</strong> en <strong>week{{ logs_aantal + 1 }}.txt</strong> in jouw studentenmap.
+  </p>
+
+  <div class="rij">
+    <button class="btn" type="submit">Opslaan & bestanden aanmaken →</button>
+    <a href="{{ url_for('student_dashboard') }}" class="btn btn-ghost">annuleren</a>
+  </div>
+</form>
+
+{% endblock %}

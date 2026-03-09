@@ -1,0 +1,29 @@
+{% extends "basis.html" %}
+{% block inhoud %}
+
+<h1>{% if project %}Project bewerken{% else %}Project instellen{% endif %}</h1>
+<h3>Vul de basisgegevens in — je kan dit altijd later aanpassen</h3>
+
+<form method="POST">
+  <label>Projecttitel</label>
+  <input type="text" name="titel" value="{{ project.titel if project else '' }}" required placeholder="bv. Hand-bestuurde camera tracking">
+
+  <label>Teamleden</label>
+  <input type="text" name="teamleden" value="{{ project.teamleden if project else '' }}" placeholder="bv. Maxim, Jitse">
+
+  <label>Doelstelling — wat wil je bereiken?</label>
+  <textarea name="doel" placeholder="Beschrijf wat je project moet bereiken...">{{ project.doel if project else '' }}</textarea>
+
+  <label>Planning & deadlines</label>
+  <textarea name="planning" placeholder="bv. Project 1 klaar voor december examens, Project 2 tot juni...">{{ project.planning if project else '' }}</textarea>
+
+  <label>Benodigde materialen</label>
+  <textarea name="materialen" placeholder="Raspberry Pi, camera, software...">{{ project.materialen if project else '' }}</textarea>
+
+  <div class="rij">
+    <button class="btn" type="submit">Opslaan →</button>
+    <a href="{{ url_for('student_dashboard') }}" class="btn btn-ghost">annuleren</a>
+  </div>
+</form>
+
+{% endblock %}

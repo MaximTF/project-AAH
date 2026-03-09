@@ -1,0 +1,80 @@
+{% extends "basis.html" %}
+{% block inhoud %}
+
+<div class="rij" style="margin-bottom:2rem">
+  <h1>{{ user.naam }}'s project</h1>
+  {% if project %}
+    <a href="{{ url_for('project_instellen') }}" class="btn btn-ghost">project bewerken</a>
+  {% endif %}
+</div>
+
+{% if not project %}
+  <div class="kaart" style="border-color:var(--accent)">
+    <p style="margin-bottom:1rem;color:var(--muted)">Je hebt je project nog niet ingesteld. Vul eerst de basisgegevens in.</p>
+    <a href="{{ url_for('project_instellen') }}" class="btn">Project instellen →</a>
+  </div>
+
+{% else %}
+
+  <div class="raster-2">
+    <div class="kaart">
+      <div class="kaart-label">Projecttitel</div>
+      <div class="kaart-waarde" style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700">{{ project.titel }}</div>
+    </div>
+    <div class="kaart">
+      <div class="kaart-label">Teamleden</div>
+      <div class="kaart-waarde">{{ project.teamleden }}</div>
+    </div>
+  </div>
+
+  <div class="kaart">
+    <div class="kaart-label">Doelstelling</div>
+    <div class="kaart-waarde">{{ project.doel }}</div>
+  </div>
+
+  <div class="raster-2">
+    <div class="kaart">
+      <div class="kaart-label">Planning & deadlines</div>
+      <div class="kaart-waarde">{{ project.planning }}</div>
+    </div>
+    <div class="kaart">
+      <div class="kaart-label">Benodigde materialen</div>
+      <div class="kaart-waarde">{{ project.materialen }}</div>
+    </div>
+  </div>
+
+  <div class="ruimte"></div>
+
+  <div class="rij" style="margin-bottom:1.5rem">
+    <h2 style="margin:0">Wekelijkse logs</h2>
+    <a href="{{ url_for('nieuw_log') }}" class="btn">+ week toevoegen</a>
+  </div>
+
+  {% if not logs %}
+    <p style="color:var(--muted)">Nog geen logs. Voeg je eerste weekupdate toe.</p>
+  {% endif %}
+
+  {% for log in logs %}
+    <div class="log-item">
+      <div class="log-datum">Week {{ log.weeknummer }} — {{ log.datum }}</div>
+
+      <div class="kaart-label" style="margin-top:.5rem">Wat heb ik gedaan?</div>
+      <div class="kaart-waarde" style="margin-bottom:.75rem">{{ log.wat_gedaan }}</div>
+
+      {% if log.ai_samenvatting %}
+        <div class="kaart-label">AI samenvatting</div>
+        <div class="kaart-waarde" style="color:var(--accent);margin-bottom:.75rem;font-size:.85rem">{{ log.ai_samenvatting }}</div>
+      {% endif %}
+
+      <div class="kaart-label">Mijn reflectie</div>
+      <div class="kaart-waarde" style="color:var(--muted)">{{ log.reflectie }}</div>
+
+      <div style="margin-top:.75rem">
+        <a href="{{ url_for('bewerk_log', log_id=log.id) }}" class="btn btn-ghost" style="font-size:.75rem;padding:.35rem .9rem">bewerken</a>
+      </div>
+    </div>
+  {% endfor %}
+
+{% endif %}
+
+{% endblock %}

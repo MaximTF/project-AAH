@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GO! Erasmusatheneum Deinze — Ontdek jouw studierichting. ASO, TSO en BSO in Deinze." />
+  <title>GO! Erasmusatheneum Deinze</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+
+      <a href="/" class="nav-brand">
+        <div class="nav-brand-mark">
+          <svg viewBox="0 0 20 20" fill="none">
+            <path d="M10 2L3 6v8l7 4 7-4V6L10 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M10 2v12M3 6l7 4 7-4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">Erasmusatheneum</span>
+          <span class="nav-brand-city">GO! Deinze</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="/" class="nav-link active">Home</a></li>
+        <li><a href="#richtingen" class="nav-link">Richtingen</a></li>
+        <li><a href="#schoolleven" class="nav-link">Schoolleven</a></li>
+        <li><a href="#nieuws" class="nav-link">Nieuws</a></li>
+        <li><a href="contact.html" class="nav-link nav-link-cta">Inschrijven</a></li>
+      </ul>
+
+      <button class="nav-burger" id="nav-burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="/">Home</a>
+    <a href="#richtingen">Richtingen</a>
+    <a href="#schoolleven">Schoolleven</a>
+    <a href="#nieuws">Nieuws</a>
+    <a href="contact.html" class="mobile-cta">Inschrijven</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-kicker">
+        <span class="kicker-pill">GO! Onderwijs</span>
+        Deinze
+      </div>
+      <h1 class="hero-title">
+        Ontdek<br><em>jouw richting</em>
+      </h1>
+      <p class="hero-body">
+        Van wetenschappen tot sport, van techniek tot IT —
+        bij Erasmusatheneum vind je een opleiding die past bij wie jij bent.
+      </p>
+      <div class="hero-actions">
+        <a href="#richtingen" class="btn btn-fill">
+          Bekijk alle richtingen
+          <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#opendeur" class="btn btn-ghost">Opendeurdag</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>12+</strong>
+          <span>richtingen</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>ASO · TSO · BSO</strong>
+          <span>alle types</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>900+</strong>
+          <span>leerlingen</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!--
+        FOTO'S TOEVOEGEN:
+        Vervang elke <div class="photo-cell"> door:
+        <div class="photo-cell">
+          <img src="images/foto-naam.jpg" alt="Beschrijving">
+        </div>
+        Aanbevolen afmetingen: zie README.md
+      -->
+      <div class="hero-mosaic">
+        <div class="photo-cell photo-cell--tall">
+          <div class="photo-placeholder">Schoolgebouw<br><small>aanbevolen: 600×900px</small></div>
+        </div>
+        <div class="photo-cell">
+          <div class="photo-placeholder">Leerlingen<br><small>aanbevolen: 600×450px</small></div>
+        </div>
+        <div class="photo-cell">
+          <div class="photo-placeholder">Klaslokaal<br><small>aanbevolen: 600×450px</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       RICHTINGEN
+  ═══════════════════════════════════════ -->
+  <section class="richtingen-section" id="richtingen">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-header-left">
+          <span class="overline">Studieaanbod</span>
+          <h2 class="section-title">Kies jouw richting</h2>
+          <p class="section-lead">
+            Klik op een richting voor alle info — vakken, lesuren en wat je er later mee doet.
+          </p>
+        </div>
+        <div class="filter-panel">
+          <div class="filter-row" id="filter-graad">
+            <span class="filter-label">Graad</span>
+            <button class="filter-pill on" data-graad="alle">1ste graad</button>
+            <button class="filter-pill" data-graad="2">2de graad</button>
+            <button class="filter-pill" data-graad="3">3de graad</button>
+          </div>
+          <div class="filter-row" id="filter-type">
+            <span class="filter-label">Type</span>
+            <button class="filter-pill on" data-type="alle">Alle</button>
+            <button class="filter-pill" data-type="aso">ASO</button>
+            <button class="filter-pill" data-type="tso">TSO</button>
+            <button class="filter-pill" data-type="bso">BSO</button>
+          </div>
+        </div>
+      </div>
+
+      <!--
+        ═══════════════════════════════════════════════════
+        RICHTING GRID
+
+        Nieuwe richting toevoegen:
+        1. Kopieer een .richting-card blok hieronder
+        2. Stel in:
+           - data-graad = "1", "2" of "3"
+           - data-type  = "aso", "tso" of "bso"
+           - data-key   = unieke naam zonder spaties
+           - onclick    = openModal('jouw-key')
+        3. Voeg foto toe: vervang .card-img-placeholder door <img>
+        4. Voeg data-entry toe in js/richtingen.js
+        ═══════════════════════════════════════════════════
+      -->
+      <div class="richting-grid" id="richting-grid">
+
+        <!-- ── 1STE GRAAD ── -->
+        <article class="richting-card" data-graad="1" data-type="aso" data-key="agraad" onclick="openModal('agraad')">
+          <div class="card-img-wrap">
+            <!-- <img src="images/agraad.jpg" alt="A-stroom"> -->
+            <div class="card-img-placeholder" style="--ph-color: #c8d8ec;">
+              <span>Foto: A-stroom klas</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-aso">ASO</span>
+              <span class="tag tag-grade">1ste graad</span>
+            </div>
+            <h3 class="card-name">A-stroom</h3>
+            <p class="card-desc">Brede basisvorming. Alle opties voor de tweede graad blijven open.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden per week
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="richting-card" data-graad="1" data-type="bso" data-key="bgraad" onclick="openModal('bgraad')">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="--ph-color: #c8dcd0;">
+              <span>Foto: B-stroom activiteit</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-bso">BSO</span>
+              <span class="tag tag-grade">1ste graad</span>
+            </div>
+            <h3 class="card-name">B-stroom</h3>
+            <p class="card-desc">Praktijkgericht en op jouw tempo. Extra begeleiding en hands-on leren.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden per week
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <!-- ── 2DE GRAAD ── -->
+        <article class="richting-card" data-graad="2" data-type="aso" data-key="wet-wisk-2" onclick="openModal('wet-wisk-2')">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="--ph-color: #c4d0e8;">
+              <span>Foto: wetenschappenlabo</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-aso">ASO</span>
+              <span class="tag tag-grade">2de graad</span>
+            </div>
+            <h3 class="card-name">Wetenschappen – Wiskunde</h3>
+            <p class="card-desc">Stevige wetenschappelijke basis. Springplank naar technische of wetenschappelijke studies.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden · 6u wiskunde
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="richting-card" data-graad="2" data-type="aso" data-key="humane-2" onclick="openModal('humane-2')">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="--ph-color: #d8c8e0;">
+              <span>Foto: humane wetenschappen</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-aso">ASO</span>
+              <span class="tag tag-grade">2de graad</span>
+            </div>
+            <h3 class="card-name">Humane Wetenschappen</h3>
+            <p class="card-desc">Maatschappij, gedrag en talen. Kritisch denken en communiceren als rode draad.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden per week
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="richting-card" data-graad="2" data-type="aso" data-key="sport-2" onclick="openModal('sport-2')">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="--ph-color: #c4d8c8;">
+              <span>Foto: sporttraining</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-aso">ASO</span>
+              <span class="tag tag-grade">2de graad</span>
+            </div>
+            <h3 class="card-name">Sportwetenschappen</h3>
+            <p class="card-desc">Fulltime studeren én sporten. Een volledig ASO-pakket met dagelijkse training.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden · 6–8u sport
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <!-- ── 3DE GRAAD ── -->
+        <article class="richting-card" data-graad="3" data-type="aso" data-key="wet-wisk-3" onclick="openModal('wet-wisk-3')">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="--ph-color: #bccce0;">
+              <span>Foto: wiskunde / labo</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-aso">ASO</span>
+              <span class="tag tag-grade">3de graad</span>
+            </div>
+            <h3 class="card-name">Wetenschappen – Wiskunde</h3>
+            <p class="card-desc">Het meest uitdagende wetenschappelijke programma. Klaar voor universiteit: exacte wetenschappen of geneeskunde.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden · 8u wiskunde
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="richting-card" data-graad="3" data-type="aso" data-key="humane-3" onclick="openModal('humane-3')">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="--ph-color: #d4c4dc;">
+              <span>Foto: humane klas</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-aso">ASO</span>
+              <span class="tag tag-grade">3de graad</span>
+            </div>
+            <h3 class="card-name">Humane Wetenschappen</h3>
+            <p class="card-desc">Rechten, communicatie, sociologie — brede vorming met sterke nadruk op talen en redeneren.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden · 8u talen
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="richting-card" data-graad="3" data-type="tso" data-key="applicatie-databeheer" onclick="openModal('applicatie-databeheer')">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="--ph-color: #c4cce0;">
+              <span>Foto: IT klas / computers</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-tso">TSO</span>
+              <span class="tag tag-grade">3de graad</span>
+              <span class="tag tag-dubbel">Dubbele finaliteit</span>
+            </div>
+            <h3 class="card-name">Applicatie &amp; Databeheer</h3>
+            <p class="card-desc">Programmeren, databases en webontwikkeling. Direct aan het werk of verder studeren in IT.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              32 lestijden · 10u IT-vakken
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <!--
+          ▸ NIEUWE RICHTING TOEVOEGEN — kopieer dit blok:
+
+        <article class="richting-card" data-graad="3" data-type="bso" data-key="jouw-key" onclick="openModal('jouw-key')">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="- -ph-color: #c8d4c8;">
+              <span>Foto: beschrijving</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag-bso">BSO</span>
+              <span class="tag tag-grade">3de graad</span>
+            </div>
+            <h3 class="card-name">Naam Richting</h3>
+            <p class="card-desc">Korte omschrijving in 1-2 zinnen.</p>
+            <div class="card-hours">
+              <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              X lestijden per week
+            </div>
+            <span class="card-cta">
+              Meer weten
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+        -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SCHOOLLEVEN
+  ═══════════════════════════════════════ -->
+  <section class="life-section" id="schoolleven">
+    <div class="container">
+      <div class="life-inner">
+        <div class="life-text">
+          <span class="overline">Meer dan lessen</span>
+          <h2 class="section-title">Schoolleven bij Erasmusatheneum</h2>
+          <p>
+            Sport, projecten, uitstappen, leerlingenraad en stages —
+            bij ons stopt het leren niet aan de deur van het klaslokaal.
+          </p>
+          <a href="#" class="btn btn-ghost" style="width: fit-content; margin-top: 1.5rem;">
+            Meer over het schoolleven
+            <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="life-photos">
+          <!--
+            FOTO'S: vervang .photo-placeholder door <img src="..." alt="...">
+          -->
+          <div class="life-photo life-photo--main">
+            <div class="photo-placeholder">Foto: activiteit<br><small>aanbevolen: 500×700px</small></div>
+          </div>
+          <div class="life-photo">
+            <div class="photo-placeholder">Foto: sport<br><small>500×340px</small></div>
+          </div>
+          <div class="life-photo">
+            <div class="photo-placeholder">Foto: project<br><small>500×340px</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       OPEN DEUR CTA
+  ═══════════════════════════════════════ -->
+  <section class="opendeur-section" id="opendeur">
+    <div class="container">
+      <div class="opendeur-inner">
+        <div>
+          <span class="overline" style="color: rgba(255,255,255,0.5);">Nog vragen?</span>
+          <h2>Kom langs op de opendeurdag</h2>
+          <p>Ontmoet onze leerkrachten en leerlingen, volg een rondleiding en ontdek welke richting bij jou past.</p>
+        </div>
+        <div class="opendeur-actions">
+          <a href="contact.html" class="btn btn-white">
+            Schrijf je in
+            <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="contact.html" class="btn btn-ghost-white">Contacteer ons</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="nav-brand-mark" style="--mark-size: 28px;">
+              <svg viewBox="0 0 20 20" fill="none">
+                <path d="M10 2L3 6v8l7 4 7-4V6L10 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M10 2v12M3 6l7 4 7-4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            GO! Erasmusatheneum Deinze
+          </div>
+          <p>Alfons Claeystraat 4 · 9800 Deinze<br>Tel. 09 386 70 80<br>info@erasmusatheneum.be</p>
+        </div>
+        <div class="footer-col">
+          <h4>Richtingen</h4>
+          <a href="#">1ste graad</a>
+          <a href="#">2de graad</a>
+          <a href="#">3de graad</a>
+          <a href="#">Lessentabellen</a>
+        </div>
+        <div class="footer-col">
+          <h4>School</h4>
+          <a href="#">Over ons</a>
+          <a href="#">Schoolleven</a>
+          <a href="#">Nieuws</a>
+          <a href="#">Kalender</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="contact.html">Inschrijven</a>
+          <a href="#">Opendeurdag</a>
+          <a href="#">Secretariaat</a>
+          <a href="#">CLB</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 GO! Erasmusatheneum Deinze</span>
+        <span>GO! Onderwijs van de Vlaamse Gemeenschap</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════
+       MODAL
+  ═══════════════════════════════════════ -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeOnBackdrop(event)">
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+      <div class="modal-cover" id="modal-cover">
+        <div class="modal-cover-bg" id="modal-cover-bg"></div>
+        <!--
+          MODAL FOTO: uncomment en pas src aan per richting (in richtingen.js)
+          <img class="modal-cover-img" id="modal-cover-img" src="" alt="">
+        -->
+        <div class="modal-cover-gradient"></div>
+        <button class="modal-close" onclick="closeModal()" aria-label="Sluiten">
+          <svg viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <div class="modal-cover-content">
+          <div class="modal-pretitle" id="modal-pretitle"></div>
+          <h2 class="modal-cover-title" id="modal-title"></h2>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-intro" id="modal-intro"></p>
+
+        <div class="modal-hours" id="modal-hours"></div>
+
+        <div class="modal-cols" id="modal-cols"></div>
+
+        <div class="modal-cta">
+          <div>
+            <p>Interesse? Kom langs op onze opendeurdag.</p>
+            <strong>We beantwoorden al je vragen.</strong>
+          </div>
+          <a href="contact.html" class="btn btn-fill">Contacteer ons</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/richtingen.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

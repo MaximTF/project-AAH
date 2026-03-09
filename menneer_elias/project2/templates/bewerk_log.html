@@ -1,0 +1,24 @@
+{% extends "basis.html" %}
+{% block inhoud %}
+
+<h1>Week {{ log.weeknummer }} bewerken</h1>
+<h3>{{ log.datum }}</h3>
+
+<form method="POST">
+  <label>Wat heb je gedaan?</label>
+  <textarea name="wat_gedaan" required>{{ log.wat_gedaan }}</textarea>
+
+  <label>Jouw persoonlijke reflectie</label>
+  <textarea name="reflectie">{{ log.reflectie }}</textarea>
+
+  <p style="font-size:.8rem;color:var(--muted);margin-bottom:1.2rem">
+    💡 De bestanden week{{ log.weeknummer }}.md en week{{ log.weeknummer }}.txt worden overschreven met de nieuwe inhoud.
+  </p>
+
+  <div class="rij">
+    <button class="btn" type="submit">Opslaan & bestanden bijwerken →</button>
+    <a href="{{ url_for('student_dashboard') }}" class="btn btn-ghost">annuleren</a>
+  </div>
+</form>
+
+{% endblock %}
